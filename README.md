@@ -22,7 +22,7 @@
 | **Davis** | **0.177** ± 0.013 | 0.903 ± 0.005 | 0.887 ± 0.008 |
 | **KIBA** | **0.140** ± 0.004 | 0.892 ± 0.002 | 0.896 ± 0.003 |
 
-[Table 2 of the paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC11502498/#btae594-T2) reports means and standard deviations over five runs on the filtered datasets, with random 80/10/10 train, validation and test splits. Each run used **200 epochs**. The [default configuration](./configs/default_config.yaml) runs for **2 epochs** for a quick check.
+[Table 2 of the paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC11502498/#btae594-T2) reports results on the filtered datasets across five random seeds. Each run used an 80/10/10 train/validation/test split and **200 epochs**. The [default configuration](./configs/default_config.yaml) runs for **2 epochs** for a quick check.
 
 ![PocketDTA architecture integrating drug features, protein sequences and 3D binding pockets through bilinear attention](./PocketDTA.jpg)
 
